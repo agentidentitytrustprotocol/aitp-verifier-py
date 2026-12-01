@@ -16,7 +16,7 @@ on:
         default: ''
 jobs:
   bump:
-    uses: agentidentitytrustprotocol/aitp-ci/.github/workflows/bump-spec-ref.yml@8d2c1aea7c97ddc14ad0e8e2e30457228838572e # v1
+    uses: agentidentitytrustprotocol/aitp-ci/.github/workflows/bump-spec-ref.yml@09e475c2379af208c9bb521ef825a5cf358aa3de # v1
     with:
       mode: file
       file: SPEC_VERSION
